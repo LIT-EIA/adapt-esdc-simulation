@@ -7,12 +7,28 @@
     <ul class="simulation-task-list after">
       <li data-task-id="{{id}}" data-task-readable-id="{{readableID}}" class="checkbox-group auto-task">
         <div aria-hidden="true" class="input"><input type="checkbox"  disabled></div>
-        <div class="label"><span aria-hidden="true" class="checkbox"></span><span class="completed-task sr-only"></span><span class="task-label">{{t 'adapt-simulation-start-simulation' }}</span></div>
+        <div class="label">
+          <span aria-hidden="true" class="checkbox"></span>
+          <span class="completed-task sr-only"></span>
+          <span class="task-label">
+            <span class="task-number" aria-hidden="true">1.</span>
+            <span class="sr-only">1. </span>
+            {{t 'adapt-simulation-start-simulation' }}
+          </span>
+        </div>
       </li>
       {{#each tasks}}
       <li data-task-id="{{id}}" data-task-readable-id="{{readableID}}" class="checkbox-group {{#if @first}}first-task{{/if}}">
         <div aria-hidden="true" class="input"><input type="checkbox"  disabled></div>
-        <div class="label"><span aria-hidden="true" class="checkbox"></span><span class="completed-task sr-only"></span><span class="task-label">{{{_taskLabel}}}</span></div>
+        <div class="label">
+          <span aria-hidden="true" class="checkbox"></span>
+          <span class="completed-task sr-only"></span>
+          <span class="task-label">
+            <span class="task-number" aria-hidden="true">{{inc2 @index}}.</span>
+            <span class="sr-only">{{inc2 @index}}. </span>
+            {{{_taskLabel}}}
+          </span>
+        </div>
       </li>
       {{/each}}
     </ul>
@@ -20,7 +36,15 @@
       {{#each tasks}}
       <li data-task-id="{{id}}" data-task-readable-id="{{readableID}}" class="checkbox-group {{#if @first}}first-task{{/if}}">
         <div aria-hidden="true" class="input"><input type="checkbox"  disabled></div>
-        <div class="label"><span aria-hidden="true" class="checkbox"></span><span class="completed-task sr-only"></span><span class="task-label">{{{_taskLabel}}}</span></div>
+        <div class="label">
+          <span aria-hidden="true" class="checkbox"></span>
+          <span class="completed-task sr-only"></span>
+          <span class="task-label">
+            <span class="task-number" aria-hidden="true">{{inc2 @index}}.</span>
+            <span class="sr-only">{{inc2 @index}}. </span>
+            {{{_taskLabel}}}
+          </span>
+        </div>
       </li>
       {{/each}}
     </ul>

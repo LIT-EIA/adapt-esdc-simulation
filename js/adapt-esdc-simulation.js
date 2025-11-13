@@ -2,10 +2,11 @@ define([
   'core/js/adapt',
   './simulationView',
   'core/js/models/itemsComponentModel',
+  './helpers/hbsHelperMethods',
   './helpers/keyboardTrap',
   './helpers/simulationNotify',
   './lang/translation'
-], function (Adapt, SimulationView, ItemsComponentModel, KeyBoardTrapHelper, SimulationNotify, Translation) {
+], function (Adapt, SimulationView, ItemsComponentModel, HbsHelperMethods, KeyBoardTrapHelper, SimulationNotify, Translation) {
 
   Adapt.once("i18n:ready", function () {
       Translation.loadTranslations(Adapt);
